@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pizza Shop | Fresh, hand-stretched pizza</title>
+  <meta name="description" content="Hand-stretched pizza baked hot and fresh. See our menu, opening hours and how to order.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/alfa-slab-one.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="logo" href="#top"><img src="images/favicon.svg" alt="" width="36" height="36">Pizza Shop</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Main">
+        <a href="#menu">Our pizzas</a>
+        <a href="#about">About</a>
+        <a href="#visit">Hours and location</a>
+        <a class="button" href="#order">Order now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <img class="hero-photo" src="images/hero.jpg" alt="Margherita pizza with melted mozzarella and fresh basil" width="1920" height="1080" fetchpriority="high">
+      <div class="wrap hero-text">
+        <h1>Hot pizza, made by hand</h1>
+        <p>Fresh dough, real mozzarella and a very hot oven. Pick up, dine in or have it delivered.</p>
+        <div class="actions">
+          <a class="button" href="#order">Order now</a>
+          <a class="button button-outline" href="#menu">See the menu</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="menu">
+      <h2>Our pizzas</h2>
+      <p class="intro">Every pizza is 12 inches and stretched to order.</p>
+      <ul class="cards">
+        <li class="card">
+          <img src="images/margherita.jpg" alt="Margherita pizza" width="800" height="600" loading="lazy">
+          <div class="card-head">
+            <h3>Margherita</h3>
+            <p class="price">$12</p>
+          </div>
+          <p>Tomato sauce, fresh mozzarella, basil, olive oil</p>
+          <p class="tag">Vegetarian</p>
+        </li>
+        <li class="card">
+          <img src="images/pepperoni.jpg" alt="Pepperoni pizza" width="800" height="600" loading="lazy">
+          <div class="card-head">
+            <h3>Pepperoni</h3>
+            <p class="price">$14</p>
+          </div>
+          <p>Tomato sauce, mozzarella, crisp-edged pepperoni</p>
+        </li>
+        <li class="card">
+          <img src="images/veggie.jpg" alt="Garden Veggie pizza" width="800" height="600" loading="lazy">
+          <div class="card-head">
+            <h3>Garden Veggie</h3>
+            <p class="price">$14</p>
+          </div>
+          <p>Bell peppers, red onion, black olives, tomato, mozzarella</p>
+          <p class="tag">Vegetarian</p>
+        </li>
+        <li class="card">
+          <img src="images/mushroom.jpg" alt="Roasted Mushroom pizza" width="800" height="600" loading="lazy">
+          <div class="card-head">
+            <h3>Roasted Mushroom</h3>
+            <p class="price">$15</p>
+          </div>
+          <p>Mushrooms, garlic, thyme, mozzarella, white sauce</p>
+          <p class="tag">Vegetarian</p>
+        </li>
+        <li class="card">
+          <img src="images/chicken.jpg" alt="Barbecue Chicken pizza" width="800" height="600" loading="lazy">
+          <div class="card-head">
+            <h3>Barbecue Chicken</h3>
+            <p class="price">$16</p>
+          </div>
+          <p>Grilled chicken, barbecue sauce, red onion, cilantro</p>
+        </li>
+        <li class="card">
+          <img src="images/four-cheese.jpg" alt="Four Cheese pizza" width="800" height="600" loading="lazy">
+          <div class="card-head">
+            <h3>Four Cheese</h3>
+            <p class="price">$15</p>
+          </div>
+          <p>Mozzarella, parmesan, gorgonzola, ricotta</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="about" id="about">
+      <div class="wrap about-grid">
+        <img src="images/about.jpg" alt="Hands stretching pizza dough on a floured counter" width="1200" height="900" loading="lazy">
+        <div>
+          <h2>It starts with the dough</h2>
+          <p>We mix our dough in the shop, let it rest until it is light, and stretch each base by hand when you order.</p>
+          <p>Then it goes into a very hot oven, so the crust comes out crisp at the edge and soft in the middle.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap visit" id="visit">
+      <div>
+        <h2>Hours and location</h2>
+        <!-- Replace the address and hours with your own. -->
+        <address>123 Main Street<br>Your City</address>
+      </div>
+      <table>
+        <caption class="visually-hidden">Opening hours</caption>
+        <tr><th scope="row">Monday to Thursday</th><td>11 am to 10 pm</td></tr>
+        <tr><th scope="row">Friday and Saturday</th><td>11 am to 11 pm</td></tr>
+        <tr><th scope="row">Sunday</th><td>12 pm to 9 pm</td></tr>
+      </table>
+    </section>
+
+    <section class="order" id="order">
+      <div class="wrap">
+        <h2>Ready to order?</h2>
+        <p>Call us and we will have it hot when you arrive, or bring it to your door.</p>
+        <!-- Replace both copies of the phone number with your own. -->
+        <a class="button button-light" href="tel:5550100">Call 555-0100</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year">2026</span> Pizza Shop</p>
+      <p><a href="#top">Back to top</a></p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
