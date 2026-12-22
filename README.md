@@ -9,6 +9,7 @@ These are placeholders in `index.html`. Replace them with your own:
 - Shop name ("Pizza Shop")
 - Address and opening hours
 - Phone number (the link and the button text)
+- WhatsApp number (the `wa.me` link near the end of the page)
 - Pizzas and prices
 
 ## Images
