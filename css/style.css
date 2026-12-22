@@ -99,10 +99,16 @@ td { text-align: right; }
 .order { padding-block: clamp(3rem, 6vw, 4.5rem); background: var(--tomato); color: #fff; text-align: center; }
 .order p { margin: .9rem auto 1.75rem; max-width: 34rem; }
 
-.site-footer { padding-block: 1.75rem; background: var(--ink); color: #fff; }
+.site-footer { padding-block: 1.75rem 5.5rem; background: var(--ink); color: #fff; }
 .site-footer .wrap { display: flex; justify-content: space-between; gap: 1rem; }
 
+.whatsapp { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 5; display: flex; align-items: center; gap: .6rem; padding: .7rem 1.2rem .7rem .9rem; border-radius: 999px; background: #25d366; color: #0b2a17; font-weight: 650; text-decoration: none; box-shadow: 0 4px 14px rgb(0 0 0 / .3); }
+.whatsapp:hover { background: #1fbd5a; }
+.whatsapp:focus-visible { outline-color: var(--ink); }
+
 @media (max-width: 800px) {
+  .whatsapp { padding: .9rem; }
+  .whatsapp span { display: none; }
   .menu-toggle { display: block; }
   #nav { display: none; position: absolute; inset: 100% 0 auto; flex-direction: column; align-items: stretch; gap: 0; padding: .5rem 1.25rem 1.25rem; background: #fff; border-bottom: 1px solid var(--line); }
   #nav.open { display: flex; }
